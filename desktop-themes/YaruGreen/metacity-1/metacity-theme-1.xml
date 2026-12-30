@@ -232,6 +232,7 @@
 </draw_ops>
 
 <draw_ops name="bevel_maximized">
+	<include name="window_bg"/>
 	<!-- ** 3d beveled frame ** -->
 	<line color="shade/#B9C0A9/0.55" x1="0" y1="0" x2="width" y2="0"/>
 	<line color="shade/#B9C0A9/1.18" x1="0" y1="1" x2="width" y2="1"/>
@@ -295,6 +296,7 @@
 </draw_ops>
 
 <draw_ops name="bevel_maximized_unfocused">
+	<include name="window_bg"/>
 	<!-- ** 3d beveled frame ** -->
 	<line color="shade/#edeceb/0.55" x1="0" y1="0" x2="width" y2="0"/>
 	<line color="shade/#edeceb/1.05" x1="0" y1="1" x2="width" y2="1"/>
